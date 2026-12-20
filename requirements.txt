@@ -1,3 +1,4 @@
 streamlit
-langchain==0.0.306
+langchain==0.0.348
 openai==0.28.1
+starlette>=1.11.0 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
